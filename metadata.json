@@ -1,0 +1,5 @@
+{
+  "name": "AI Video Creator",
+  "description": "An application that generates videos from text prompts and optional images using the Gemini API. Users can describe a scene, upload a reference image, and let the AI create a short video clip.",
+  "requestFramePermissions": []
+}
